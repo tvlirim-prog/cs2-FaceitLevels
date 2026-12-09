@@ -423,8 +423,6 @@ void Runtime::Shutdown()
 		bridge.runtimeGamedata = workshop_->RuntimeGamedata();
 		SaveBridge(JoinPath(directory_, ".reload-bridge.json"), bridge);
 		workshop_->Dispose();
-		if (ownsMamBadge_ && workshop::Loader::MamHasClientBadge() && engine_)
-			engine_->ServerCommand("mm_remove_client_addon 3724637448\n");
 	}
 
 	if (pinGuard_)
@@ -527,7 +525,7 @@ void Runtime::StartWorkshop()
 			mamAddPending_ = true;
 			ownsMamBadge_ = false;
 			const uint64_t request = ++mamRequest_;
-			engine_->ServerCommand("mm_add_client_addon 3724637448\n");
+			engine_->ServerCommand("mm_add_client_addon 3846857442\n");
 			scheduler_->After(1.0, [this, request] {
 				if (stopping_ || request != mamRequest_)
 					return;
