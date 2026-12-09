@@ -301,10 +301,10 @@ void Loader::VerifyMessages()
 {
 	signonVTable_ = FactoryVTable<CNETMsg_SignonState>("SignonState", "CNETMsg_SignonState", [](CNETMsg_SignonState &m) {
 		m.set_signon_state(static_cast<SignonState_t>(kSignonStateChangeLevel));
-		m.set_addons("3724637448");
+		m.set_addons("3846857442");
 	});
 	serverInfoVTable_ = FactoryVTable<CSVCMsg_ServerInfo>("ServerInfo", "CSVCMsg_ServerInfo",
-		[](CSVCMsg_ServerInfo &m) { m.set_addon_name("3724637448"); });
+		[](CSVCMsg_ServerInfo &m) { m.set_addon_name("3846857442"); });
 	if (serverInfoVTable_ == signonVTable_)
 		throw WorkshopError("ServerInfo message type could not be verified.");
 }
