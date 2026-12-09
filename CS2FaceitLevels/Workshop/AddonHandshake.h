@@ -12,7 +12,7 @@
 
 namespace cfl::workshop {
 
-constexpr const char *kAddonId = "3724637448";
+constexpr const char *kAddonId = "3846857442";
 
 using Slots = std::map<int, uint64_t>;
 
